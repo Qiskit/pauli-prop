@@ -42,7 +42,7 @@ module-name = "pauli_prop._accelerate"
 [project.optional-dependencies]
 dev = [
     "pauli-prop[test,nbtest,lint,docs]",
-    "tox>=4.4.3",
+    "tox>=4.65.0",
 ]
 basetest = [
     "pytest>=8.0",
